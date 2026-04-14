@@ -16,8 +16,7 @@
 
 # _Руководство для пользователя_
 <img width="748" height="162" alt="image" src="https://github.com/user-attachments/assets/dbf9cb53-792a-46ea-b5d1-1c3d7888e0be" />
-<img width="748" height="733" alt="image" src="https://github.com/user-attachments/assets/1dcbecb9-0b56-4f89-be90-6df8f2809616" />
-
+<img width="751" height="875" alt="image" src="https://github.com/user-attachments/assets/74fb6fc7-e7d7-493b-9968-bd3b784240a3" />
 
 
 ### Запуск приложения
